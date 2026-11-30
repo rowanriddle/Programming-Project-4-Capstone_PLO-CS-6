@@ -1,5 +1,13 @@
 package monopolySim;
 
+/**
+ * Team Name: Team 2
+ * Team Members: Lia Day, Rowan Bailey
+ * Course and Section: CS 2430 - 501
+ * Project Name: Programming Project 4 – Fall 2026
+ * Author: Lia Day
+ */
+
 import java.util.Random;
 
 public class Dice {
@@ -9,8 +17,8 @@ public class Dice {
 	private Random random;
 	
 	
-	public Dice() {
-		random = new Random();
+	public Dice(Random random) {
+		this.random = new Random();
 	}
 	
 	public void roll() {
