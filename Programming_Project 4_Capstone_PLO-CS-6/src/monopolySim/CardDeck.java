@@ -25,7 +25,7 @@ public class CardDeck {
 	
 	public CardDeck(ArrayList<Card> drawPile) {
 		this.drawPile = new ArrayList<Card>(drawPile);
-		this.discardPile = new ArrayList<Card>(discardPile);
+		this.discardPile = new ArrayList<Card>();
 		
 		Collections.shuffle(this.drawPile);
 	}
