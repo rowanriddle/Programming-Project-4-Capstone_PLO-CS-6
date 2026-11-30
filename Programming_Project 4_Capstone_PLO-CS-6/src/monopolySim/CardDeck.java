@@ -13,8 +13,9 @@ import java.util.Collections;
 
 /**
  * Creates a card deck with draw and discard piles. 
- * Handles card mechanics of drawing, discarding draw cards and reshuffling
- * when the draw pile is empty.
+ * The draw pile is initially shuffled.
+ * Handles card mechanics of drawing and discarding draw cards 
+ * and reshuffling when the draw pile is empty.
  */
 public class CardDeck {
 
@@ -22,9 +23,11 @@ public class CardDeck {
 	private ArrayList<Card> discardPile;
 	
 	
-	public CardDeck(ArrayList<Card> drawPile, ArrayList<Card> discardPile) {
-		drawPile = new ArrayList<Card>();
-		discardPile = new ArrayList<Card>();
+	public CardDeck(ArrayList<Card> drawPile) {
+		this.drawPile = new ArrayList<Card>(drawPile);
+		this.discardPile = new ArrayList<Card>();
+		
+		Collections.shuffle(this.drawPile);
 	}
 	
 	/**
@@ -44,6 +47,16 @@ public class CardDeck {
 		
 		return drawPile.remove(0);
 	}
+	
+	/**
+	 * Adds a drawn card to the discard pile.
+	 * @param card the card being discarded.
+	 */
+	public void discardCard(Card card) {
+		if(card != null) {
+			discardPile.add(card);
+		}
+	}
 
 
 	private void reshuffleDiscardPile() {
@@ -54,6 +67,12 @@ public class CardDeck {
 		
 	}
 
+	public void returnGetOutOfJailCard(Card card) {
+		if (card != null) {
+            drawPile.add(card);
+            Collections.shuffle(drawPile);
+        }
+	}
 
 	public ArrayList<Card> getDrawPile() {
 		return drawPile;

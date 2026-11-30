@@ -5,6 +5,7 @@ package monopolySim;
  * Team Members: Lia Day, Rowan Bailey
  * Course: CS 2430 - 501
  * Project: Programming Project 4 – Fall 2026
+ * Author: Rowan Bailey
  *
  * Defines the two jail-exit strategies used in the simulation.
  */

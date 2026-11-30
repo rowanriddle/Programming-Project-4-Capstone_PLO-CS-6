@@ -1,0 +1,14 @@
+
+# Java compiled files
+bin/
+*.class
+
+# Generated Monopoly simulation results
+results/
+
+# Eclipse settings
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
