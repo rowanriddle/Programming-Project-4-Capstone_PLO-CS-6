@@ -24,10 +24,9 @@ public class Board {
 	
 	
 	public Board() {
-		spaces = new ArrayList<Space>();
-		visitsPerSpace = new int[40];
+	    spaces = new ArrayList<Space>();
+	    visitsPerSpace = new int[40];
 	    totalVisits = 0;
-	    
 	    initializeBoard();
 	}
 
